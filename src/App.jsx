@@ -11,8 +11,6 @@ function App() {
 
   return (
     <div>
-
-      <Link to="/Home">Home</Link>
       
 
       <h1>Hello, React</h1>
