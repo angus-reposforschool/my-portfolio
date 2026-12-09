@@ -15,7 +15,7 @@ function App() {
       <Link to="/Home">Home</Link>
       
 
-      <h1>Hello, React!</h1>
+      <h1>Hello, React</h1>
 
       <h2>My name is {yourName} and my favourite color is {favouriteColor}</h2>
 
