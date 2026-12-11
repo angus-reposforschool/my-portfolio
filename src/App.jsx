@@ -1,9 +1,16 @@
 import './App.css'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import chicken from './assets/fchicken.jpg'
 import Card from './components/Card.jsx'
 import About from './components/AboutMeCard.jsx'
 import Interest from './components/InterestCard.jsx'
 import Blurb from './components/Blurb.jsx'
+import Header from './components/Header.jsx'
+import Home from './pages/Home'
+import AboutP from './pages/About'
+import Work from './pages/Work'
+import Resume from './pages/Resume'
+
 
 function App() {
 
@@ -15,6 +22,17 @@ function App() {
 
   return (
     <div>
+
+      <HashRouter>
+        <Header />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<AboutP />} />
+          <Route path="/work" element={<Work />} />
+          <Route path="/resume" element={<Resume />} />
+        </Routes>
+      </HashRouter>
+
       
 
       <h1>Hello, React</h1>
