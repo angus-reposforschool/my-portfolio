@@ -1,5 +1,9 @@
 import './App.css'
 import chicken from './assets/fchicken.jpg'
+import Card from './components/Card.jsx'
+import About from './components/AboutMeCard.jsx'
+import Interest from './components/InterestCard.jsx'
+import Blurb from './components/Blurb.jsx'
 
 function App() {
 
@@ -29,7 +33,13 @@ function App() {
       </ul>
 
       <img src={chicken} alt="fried chicken" />
-    </div>
+
+      <Card />
+      <Card />
+      <About />
+      <Interest />
+      <Blurb />
+    </div>  
 
   );
 
