@@ -6,6 +6,7 @@ import About from './components/AboutMeCard.jsx'
 import Interest from './components/InterestCard.jsx'
 import Blurb from './components/Blurb.jsx'
 import Header from './components/Header.jsx'
+import Home from './pages/Home.jsx'
 import AboutP from './pages/About'
 import Work from './pages/Work'
 import Resume from './pages/Resume'
@@ -25,7 +26,7 @@ function App() {
       <HashRouter>
         <Header />
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/home" element={<Home />} />
           <Route path="/about" element={<AboutP />} />
           <Route path="/work" element={<Work />} />
           <Route path="/resume" element={<Resume />} />
